@@ -1,0 +1,6 @@
+@Hotel_Booking_B2B_Server_HostAddress = http://localhost:5179
+
+GET {{Hotel_Booking_B2B_Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
